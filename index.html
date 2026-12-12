@@ -19,13 +19,25 @@
     <!-- Navigation -->
     <header class="header">
         <nav class="navbar">
-            <a href="#" class="logo">FZ<span>.</span></a>
+           
+<a href="#" class="logo">FZ<span>.</span></a>
 
-            <ul class="nav-links">
+<button class="menu-toggle" aria-label="Open navigation menu"
+        aria-expanded="false" aria-controls="nav-links">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+<ul class="nav-links" id="nav-links">
+
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+<li><a href="#leadership">Leadership</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
@@ -152,65 +164,125 @@
             </div>
         </section>
 
-        <!-- Projects Section -->
-        <section class="section" id="projects">
-            <p class="section-label">03 / SELECTED WORK</p>
-            <h2>Projects & experiments.</h2>
+        
+<!-- Projects Section -->
+<section class="section" id="projects">
 
-            <div class="projects-grid">
+    <p class="section-label">03 / SELECTED WORK</p>
 
-                <article class="project-card">
-                    <span class="project-number">01</span>
-                    <h3>Interactive Digital Keepsake Platform</h3>
-                    <p>
-                        A self-service platform for generating personalised
-                        interactive digital gifts and downloadable keepsakes.
-                    </p>
-                    <span class="project-tech">HTML · CSS · JavaScript · PHP</span>
-                </article>
+    <h2>Projects & experiments.</h2>
 
-                <article class="project-card">
-                    <span class="project-number">02</span>
-                    <h3>Interactive Digital Invitations</h3>
-                    <p>
-                        Custom-designed digital invitations with animations,
-                        interactive elements and mobile-first layouts.
-                    </p>
-                    <span class="project-tech">HTML · CSS · JavaScript</span>
-                </article>
+    <p class="projects-intro">
+        A collection of applications, websites and interactive
+        experiences built through experimentation and practical learning.
+    </p>
 
-                <article class="project-card">
-                    <span class="project-number">03</span>
-                    <h3>Digital Library</h3>
-                    <p>
-                        A simple digital library with organised book
-                        categories, covers and PDF access.
-                    </p>
-                    <span class="project-tech">HTML · CSS · JavaScript</span>
-                </article>
+    <div class="projects-grid">
 
-                <article class="project-card">
-                    <span class="project-number">04</span>
-                    <h3>Vehicle Identification App</h3>
-                    <p>
-                        An Android application designed to identify
-                        vehicles from uploaded or captured images.
-                    </p>
-                    <span class="project-tech">Android Studio · AI-assisted development</span>
-                </article>
+        <!-- Project 01 -->
+        <article class="project-card">
+            <span class="project-number">01 / WEB APPLICATION</span>
+            <h3>Interactive Digital Keepsake Platform</h3>
+            <p>
+                A self-service platform that allows clients to customise
+                and generate personalised, password-protected digital
+                gifts with mini-games, slideshows, scratch cards and
+                downloadable offline keepsakes.
+            </p>
+            <span class="project-tech">
+                HTML · CSS · JavaScript · PHP · JSON · Canvas API
+            </span>
+        </article>
 
-                <article class="project-card">
-                    <span class="project-number">05</span>
-                    <h3>BrainDoors</h3>
-                    <p>
-                        A riddle-based Android game where solving
-                        challenges unlocks the next level.
-                    </p>
-                    <span class="project-tech">Android Studio</span>
-                </article>
+        <!-- Project 02 -->
+        <article class="project-card">
+            <span class="project-number">02 / CREATIVE WEB</span>
+            <h3>Interactive Digital Invitations</h3>
+            <p>
+                Custom-designed, mobile-first digital invitations
+                featuring interactive reveals, animations, slideshows,
+                visual effects and personalised experiences.
+            </p>
+            <span class="project-tech">
+                HTML · CSS · JavaScript · Netlify
+            </span>
+        </article>
 
-            </div>
-        </section>
+        <!-- Project 03 -->
+        <article class="project-card">
+            <span class="project-number">03 / WEB DEVELOPMENT</span>
+            <h3>LibraryVerse</h3>
+            <p>
+                A digital library website that organises books into
+                categories with book covers, descriptions and direct
+                access to PDF reading materials.
+            </p>
+            <span class="project-tech">
+                HTML · CSS · JavaScript
+            </span>
+        </article>
+
+        <!-- Project 04 -->
+        <article class="project-card">
+            <span class="project-number">04 / E-COMMERCE</span>
+            <h3>Aurelia Jewels</h3>
+            <p>
+    An e-commerce jewellery website featuring 8 product categories
+    with 10 products each, showcasing a total of 80 products.
+    Designed to provide an organised product-browsing experience
+    with shopping cart functionality.
+</p>
+<span class="project-tech">
+    E-Commerce · Product Categorisation · Shopping Cart · 80 Products
+</span>
+        </article>
+
+        <!-- Project 05 -->
+        <article class="project-card">
+            <span class="project-number">05 / ANDROID · AI</span>
+            <h3>AutoSight AI</h3>
+            <p>
+                An AI-assisted Android application designed to identify
+                vehicle make, model and brand from an image captured
+                using a camera or selected from a device.
+            </p>
+            <span class="project-tech">
+                Android Studio · AI-assisted Development
+            </span>
+        </article>
+
+        <!-- Project 06 -->
+        <article class="project-card">
+            <span class="project-number">06 / ANDROID GAME</span>
+            <h3>BrainDoors</h3>
+            <p>
+                A riddle-based game where players solve brain-teasing
+                challenges to unlock doors and progress through
+                successive levels.
+            </p>
+            <span class="project-tech">
+                Android Studio · Game Development
+            </span>
+        </article>
+
+        <!-- Project 07 -->
+        <article class="project-card">
+            <span class="project-number">07 / APPLICATION</span>
+            <h3>Coding Quiz Application</h3>
+            <p>
+                An interactive quiz application designed to test
+                programming knowledge through coding-related
+                questions and challenges.
+            </p>
+            <span class="project-tech">
+    Android Studio · Android App Development
+</span>
+        </article>
+
+    </div>
+
+</section>
+
 
         <!-- Experience Section -->
         <section class="section" id="experience">
@@ -242,9 +314,81 @@
             </div>
         </section>
 
+<!-- Achievements Section -->
+<section class="section" id="achievements">
+
+    <p class="section-label">06 / ACHIEVEMENTS</p>
+    <h2>Milestones that matter.</h2>
+
+    <div class="achievements-grid">
+
+        <div class="achievement-card">
+            <span class="achievement-value">9.51</span>
+            <h3>Current CGPA</h3>
+            <p>Bachelor of Computer Applications — After four semesters</p>
+        </div>
+
+        <div class="achievement-card">
+            <span class="achievement-value">97.5%</span>
+            <h3>PUC Academic Result</h3>
+            <p>College Topper</p>
+        </div>
+
+        <div class="achievement-card">
+            <span class="achievement-value">95.2%</span>
+            <h3>SSLC Academic Result</h3>
+            <p>Class 10</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Leadership Section -->
+<section class="section" id="leadership">
+
+    <p class="section-label">07 / LEADERSHIP</p>
+    <h2>Leadership beyond the classroom.</h2>
+
+    <div class="leadership-card">
+
+        <div>
+            <span class="experience-date">2026 — 2027</span>
+            <h3>Student Council President</h3>
+            <p>Misbah Women's College</p>
+        </div>
+
+        <p>
+            Elected unanimously to lead the student council,
+            coordinate student initiatives and contribute to
+            institutional activities and events.
+        </p>
+
+    </div>
+
+    <div class="leadership-card">
+
+        <div>
+            <span class="experience-date">2023 — 2024</span>
+            <h3>Student Council President</h3>
+            <p>Misbah PU College</p>
+        </div>
+
+        <p>
+            Elected through a student council election,
+            demonstrating leadership, communication and
+            student representation.
+        </p>
+
+    </div>
+
+</section>
+
+
         <!-- Contact Section -->
         <section class="section contact-section" id="contact">
-            <p class="section-label">06 / GET IN TOUCH</p>
+            <p class="section-label">08 / GET IN TOUCH</p>
             <h2>Have an idea?<br>Let's create something meaningful.</h2>
 
             <a href="mailto:fathimathzulfah.work@gmail.com" class="primary-button">
